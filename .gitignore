@@ -1,0 +1,52 @@
+# KiCad backups / autosaves
+*-backups/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+*.tmp
+
+# KiCad generated cache
+fp-info-cache
+
+# KiCad local/project UI state
+*.kicad_prl
+*.kicad_pro-bak
+
+# Exported manufacturing / documentation outputs
+gerber/
+gerbers/
+fab/
+fabrication/
+production/
+outputs/
+export/
+exports/
+*.gbr
+*.drl
+*.pos
+*.rpt
+*.net
+*.dsn
+*.ses
+
+# 3D/exported artifacts
+*.step
+*.stp
+*.wrl
+*.svg
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
